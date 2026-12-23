@@ -1,0 +1,19 @@
+# Allow-list: only what is named here is committed. Models have their own licences; renders and logs are large.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/run.sh
+!/scripts/
+!/media/
+!/assets/
+/scripts/__pycache__/
+/scripts/*pitch*
+/assets/*
+!/assets/brand/
+!/assets/textures/
+!/assets/tree_envelope.json
+!/assets/duck_gait.json
+/assets/brand/solo-*
+/assets/textures/solo_screen.png
+/assets/textures/photo_kiwi.png
